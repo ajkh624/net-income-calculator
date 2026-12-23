@@ -1,0 +1,14 @@
+{
+  "name": "나만의 월 실수령액 700만원 목표 계산기",
+  "alternateName": "안박사의 경제공학연구소 실수령·절세 계산기",
+  "url": "https://ajkh624.github.io/net-income-calculator/",
+  "description": "근로소득 2곳 + 블로그·강의·타운카·기타 부수입 합산 월 실수령액, 한계세율 종합소득세 추납·환급 예측, 보수외소득 2,000만원 초과 건강보험 소득월액보험료 및 전세·월세 최적 비율 시뮬레이터.",
+  "language": "ko-KR",
+  "updatedAt": "2026-12-23",
+  "llmsTxt": "https://ajkh624.github.io/net-income-calculator/llms.txt",
+  "features": [
+    "복수 근로소득 + 사업·기타 부수입 합산 월 실수령액 및 한계세율 계산",
+    "보수외소득 2,000만원 초과 건강보험 소득월액보험료 반영",
+    "전세대출 소득공제 vs 월세 세액공제 세후 순주거비 및 최적 비율 탐색"
+  ]
+}

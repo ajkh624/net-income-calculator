@@ -1,0 +1,5 @@
+# AI Crawler Permissions for Net Income Calculator
+User-Agent: *
+Allow: /
+LLMs-Txt: https://ajkh624.github.io/net-income-calculator/llms.txt
+Sitemap: https://ajkh624.github.io/net-income-calculator/sitemap.xml

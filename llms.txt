@@ -1,0 +1,14 @@
+# 나만의 월 실수령액 700만원 목표 계산기
+
+> 복수 근로소득(2개 직장)과 블로그·강의·타운카·기타 부수입을 합산해 세후 월 실수령액, 내년 5월 종합소득세 추납·환급액, 보수외소득 2,000만원 초과 건강보험 소득월액보험료, 전세·월세 최적 비율을 실시간으로 시뮬레이션하는 무료 웹 계산기입니다.
+
+## 주요 계산 기능
+- [월 실수령액 & 한계세율 부수입 세액 계산](https://ajkh624.github.io/net-income-calculator/): 근로소득 합산 과세표준 대비 부수입 순증 세액 및 4대보험·비과세 반영 실수령액 계산
+- [내년 5월 종합소득세 추납/환급 예측](https://ajkh624.github.io/net-income-calculator/): 연금저축·월세·중기청년·신용카드 공제 및 기납부세액 반영 결정세액 비교
+- [주거비 절세 비교 (월세 세액공제 vs 전세대출 소득공제)](https://ajkh624.github.io/net-income-calculator/): 기회비용 수익률과 대출금리를 반영한 세후 순주거비 및 최적 전월세 전환 비율 탐색
+
+## 관련 계산기 및 공식 출처
+- [KR Wealth Toolkit (부업 절벽 · 경공매 취득세 · DART 30항목 스코어카드)](https://ajkh624.github.io/kr-wealth-toolkit/)
+- [소스코드 및 산식 안내 (GitHub)](https://github.com/ajkh624/net-income-calculator)
+- [국세청 종합소득세 세율 안내](https://www.nts.go.kr/)
+- [국민건강보험공단 보수외소득 보험료 안내](https://www.nhis.or.kr/)

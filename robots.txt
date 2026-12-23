@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajkh624.github.io/net-income-calculator/sitemap.xml
